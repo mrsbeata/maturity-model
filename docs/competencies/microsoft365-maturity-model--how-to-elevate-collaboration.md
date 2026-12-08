@@ -25,6 +25,8 @@ This article explores how organizations at any level could use the Microsoft 365
 
 ## How to move from Initial to Managed (Level 100 to 200)
 
+![Level 100 to 200](../media/banners/elevate-collaboration-100-200-single.svg)
+
 Organizations at the 100 level in many cases have completed the first move into Microsoft 365 as a simple migration of shared folders on a file server into [SharePoint](/sharepoint/introduction). At this level, most collaboration occurs in an unstructured way, unsupported by specific technologies. Task and document collaboration together with knowledge exchange in conversations take place via email or phone, or in person in physical meetings. There is minimal tracking, and an over-reliance on real-time, co-located, in person working.
 The following are potential approaches to moving from this level of collaboration to more structured and effective methods of collaboration:
 
@@ -64,6 +66,8 @@ This might include adding Status and Categorization columns and grouping and fil
 - Encourage good practice, discourage older approaches. Consider incentives and disincentives for these. It may take a while to get these incentives into place, generally at a higher maturity level.
 
 ## How to move from Managed to Defined (Level 200 to 300)
+
+![Level 200 to 300](../media/banners/elevate-collaboration-200-300-single.svg)
 
 At the 200 level, the focus tends to be on document and file collaboration; workspaces ([Microsoft Teams](https://support.microsoft.com/teams), SharePoint, etc.) start to have defined structures and content rules based on specific goals. Each team decides how to best collaborate within that workspace, though there is little reuse and minimal consistency outside each group. Lifecycle management begins to be a consideration in collaboration practices.
 
@@ -106,6 +110,8 @@ For example, all team sites focused on projects for a specific product may have 
 
 ## How to move from Managed to Predictable to (Level 300 to 400)
 
+![Level 300 to 400](../media/banners/elevate-collaboration-300-400-single.svg)
+
 Organizations at the 300 level being to find commonality across teams driving how workspaces are created and set up. Sites or Teams are created based on the type of work which will be done rather than just using out of the box templates. Document templates exist within the workspaces or are available from a wider intranet.
 The process of collaboration is well defined and agreed as a standard – and understood - business process. There are sets of defined and documented standard processes established, signed off, in use and subject to some degree of improvement over time. The processes may not have been systematically or repeatedly used to the extent needed for their users to become fully competent or the process to be validated in a range of situations, hence there are gaps in adoption and consistency. This could be considered a developmental stage - with use in a wider range of conditions and user competence development the process can develop to next level of maturity.
 
@@ -138,6 +144,8 @@ The process of collaboration is well defined and agreed as a standard – and un
 
 ## How to move from Predictable to Optimizing (Level 400 to 500)
 
+![Level 400 to 500](../media/banners/elevate-collaboration-400-500-single.svg)
+
 At the 400 level, a more strategic view of platform apps and services leads to a mixed-use set of solutions. Collaborative opportunities exist not just to facilitate ongoing work, but also to support areas of interest, centers of excellence, etc. These opportunities lead to serendipitous connections between people who might not have found each other before. Usage of the technology may also drive performance improvement efforts, since high functioning teams usually generate better practice uses of the platform.
 
 ### Governance & Security 400 to 500
@@ -150,7 +158,7 @@ At the 400 level, a more strategic view of platform apps and services leads to a
 - With the steering committee, determine a feedback cycle to continually review existing practices to support more effective collaboration. New releases and improvements to the collaboration guidelines are discussed throughout the year to ensure the newest Microsoft 365 releases and their impacts to existing processes are considered.
 - There is an increased focus on using existing metadata to present content in a search-based manner, reducing the manual work of content curation and decreasing the likelihood of duplication of content.
 
-For example, you may being exploring automation of metadata and centralized knowledge management through tools like [Topics](/microsoft-365/knowledge/topic-experiences-overview) to create topic cards, automatically surface related documents, and showcase subject matter experts.
+For example, you may begin centralizing knowledge management around curated, authoritative content in SharePoint or other governed repositories, with named content owners and a regular review process, and make that content findable through Microsoft Search. Viva Topics, which previously generated topic cards and surfaced related documents and experts, was [retired on February 22, 2025](https://learn.microsoft.com/microsoft-365/topics/changes-coming-to-topics). If you plan to use Microsoft 365 Copilot to surface related content and subject matter experts, address its licensing, configuration, permissions and data readiness first.
 
 ### Content 400 to 500
 

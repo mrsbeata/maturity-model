@@ -46,6 +46,8 @@ Some characteristics should, perhaps, be addressed a little more urgently than o
 
 ### Level 100 - Initial
 
+![Level 100](../media/banners/competency-customization-and-development-100-single.svg)
+
 The customization and development continuum are poorly understood, unmanaged and chaotic. Staff are frustrated with poor functionality but have no mechanism for requesting or implementing change. Development is characterized by building in live without going through a release process where development is tested before being put live.
 
 **[Initial level]../overview/microsoft365-maturity-model--intro.md#level-100---initial)** characteristics include:
@@ -102,6 +104,8 @@ At this level you can expect the following:
 
 ### Level 200 - Managed
 
+![Level 200](../media/banners/competency-customization-and-development-200-single.svg)
+
 Different types of development are recognized as occurring, but there are tensions between parts of the organization adopting different approaches. Shadow development continues to occur or is prohibited without providing alternatives.
 
 Staff are frustrated with poor functionality but have no mechanism for requesting or implementing change.
@@ -154,6 +158,8 @@ At this level you can expect the following:
 - There are issues when deployments occur as deployments are not repeatable and cannot be practiced.
 
 ### Level 300 - Defined
+
+![Level 300](../media/banners/competency-customization-and-development-300-single.svg)
 
 There is an appreciation of the limits of the no-code approach, low-code and pro-code approaches and some effort to introduce standards, guidance, and collaboration to structure the co-existence of different approaches against different business needs. Attempts are made to bring all approaches under some form of oversight.
 
@@ -213,6 +219,8 @@ At this level you can expect the following:
 - Improved release of systems as the structure, processes, and rigor for deployment is put in place, simplifying the IT estate, and reducing support burden and corporate risk.
 
 ### Level 400 - Predictable
+
+![Level 400](../media/banners/competency-customization-and-development-400-single.svg)
 
 There are clear processes and decision support for solution design and road-mapping consistent with business needs and impacts, encompassing the code-continuum. Standards exist, are functional, and reviewed and inconsistencies are actively eliminated. The portfolio of solutions is well understood and managed.
 
@@ -275,6 +283,8 @@ At this level you can expect the following:
 - Applications meet the needs of their users due to the user centered design approach.
 
 ### Level 500 - Optimizing
+
+![Level 500](../media/banners/competency-customization-and-development-500-single.svg)
 
 Design decisions are routinely reviewed for effectiveness and learning is applied to continually refine and optimize solutions. Advanced tools are used to measure User Experience and solution efficacy and drive up the quality of all solutions. These are also used to proactively enhance standards and to help shape training of developers.
 

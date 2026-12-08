@@ -57,6 +57,8 @@ This Search competency relies heavily on several other competencies including Co
 
 ### Level 100 - Initial
 
+![Level 100](../media/banners/competency-search-100-single.svg)
+
 **[Initial level]../overview/microsoft365-maturity-model--intro.md#level-100---initial)** characteristics include:
 
 #### 100 Governance, Risk, Compliance & Security
@@ -108,6 +110,8 @@ Productivity is compromised; compliance activities are weak; organizational and 
 
 ### Level 200 - Managed
 
+![Level 200](../media/banners/competency-search-200-single.svg)
+
 **[Managed level]../overview/microsoft365-maturity-model--intro.md#level-200---managed)** characteristics include:
 
 #### 200 Governance, Risk, Compliance & Security
@@ -157,6 +161,8 @@ Productivity and compliance remain compromised; and frustration at the inability
 
 ### Level 300 - Defined
 
+![Level 300](../media/banners/competency-search-300-single.svg)
+
 **[Defined level]../overview/microsoft365-maturity-model--intro.md#level-300---defined)** characteristics include:
 
 #### 300 Governance, Risk, Compliance & Security
@@ -196,8 +202,9 @@ Search actively adds value to organizations, releasing staff time, improving com
 At this level, Search becomes an asset to the organization. This has been recognized as an enabler that develops more efficient and effective employees. The capabilities of search are harnessed to improve the experience of businesses applications.
 AI search begins to measurably improve findability and productivity, though benefits are still dependent on user skill in crafting effective queries and content governance limitations erodes search confidence.
 
-
 ### Level 400 - Predictable
+
+![Level 400](../media/banners/competency-search-400-single.svg)
 
 **[Predictable level]../overview/microsoft365-maturity-model--intro.md#level-400---predictable)** characteristics include:
 
@@ -257,6 +264,8 @@ AI search consistently accelerates access to accurate, context‑relevant inform
 Search results can be relied on; the current versions are reliably returned; inappropriate or incorrect content is rare.
 
 ### Level 500 - Optimizing
+
+![Level 500](../media/banners/competency-search-500-single.svg)
 
 **[Optimizing level]../overview/microsoft365-maturity-model--intro.md#level-500---optimizing)** characteristics include:
 

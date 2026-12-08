@@ -101,6 +101,8 @@ Types of content cover but are not limited to the following:
 
 ### Level 100 - Initial
 
+![Level 100](../media/banners/competency-management-of-content-100-single.svg)
+
 The entry point for most organizations. There are no standards defined for how content is identified, presented or structured. The content is either stored all over the place or in one big bucket which makes it difficult for people to find.
 There is a lot of frustration at this level because people spend a lot of time finding content that they know is there.
 **[Initial level]../overview/microsoft365-maturity-model--intro.md#level-100---initial)** characteristics include:
@@ -163,6 +165,8 @@ At this level you can expect the following:
 - Staff are unnecessarily busy, stressed and frustrated.
 
 ### Level 200 - Managed
+
+![Level 200](../media/banners/competency-management-of-content-200-single.svg)
 
 **[Managed level]../overview/microsoft365-maturity-model--intro.md#level-200---managed)** characteristics include:
 
@@ -229,6 +233,8 @@ At this level you can expect the following:
 
 ### Level 300 - Defined
 
+![Level 300](../media/banners/competency-management-of-content-300-single.svg)
+
 **[Defined level]../overview/microsoft365-maturity-model--intro.md#level-300---defined)** characteristics include:
 
 #### 300 Lifecycle Management
@@ -283,6 +289,8 @@ At this level you can expect the following:
 - Improvements can be introduced and are widely adopted in key processes. Managers are seen as leaders of this adoption and benefit from their staff productivity. Some changes remain ineffective, rushed or only partially effective due to the corrosive effects of legacy content and some staff resistance.
 
 ### Level 400 - Predictable
+
+![Level 400](../media/banners/competency-management-of-content-400-single.svg)
 
 **[Predictable level]../overview/microsoft365-maturity-model--intro.md#level-400---predictable)** characteristics include:
 
@@ -344,6 +352,8 @@ At this level you can expect the following:
 - Staff and managers are able to focus on their objectives and are rarely interrupted or frustrated by the quality and accessibility of the content they need or create.
 
 ### Level 500 - Optimizing
+
+![Level 500](../media/banners/competency-management-of-content-500-single.svg)
 
 **[Optimizing level]../overview/microsoft365-maturity-model--intro.md#level-500---optimizing)** characteristics include:
 
@@ -443,7 +453,6 @@ Burgeoning automation and AI make achieving high levels of maturity realistic fo
 - SharePoint Premium
 - Stream
 - Teams
-- Topics
 
 ## Resources
 

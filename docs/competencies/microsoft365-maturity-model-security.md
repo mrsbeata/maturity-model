@@ -86,6 +86,8 @@ See the [Maturity Model for Microsoft 365 - Introduction](../index.md) for defin
 
 ## Level 100 - Initial
 
+![Level 100](../media/banners/competency-security-100-single.svg)
+
 At level 100 maturity, organizations do not view security as a business priority. Security is seen as an IT concern rather than something that affects daily operations or business success. There is no recognition that default security settings in Microsoft 365 are inadequate.
 
 ### Level 100 Characteristics
@@ -131,6 +133,8 @@ At this level, you can expect:
 ---
 
 ## Level 200 - Managed
+
+![Level 200](../media/banners/competency-security-200-single.svg)
 
 At level 200 maturity, organizations acknowledge that security matters but treat it as a checklist exercise rather than a strategic business enabler. Security is recognized as necessary after experiencing an incident, but the response is tactical rather than systematic.
 
@@ -178,6 +182,8 @@ At this level, you can expect:
 ---
 
 ## Level 300 - Defined
+
+![Level 300](../media/banners/competency-security-300-single.svg)
 
 At level 300 maturity, organizations recognize that security is essential to business continuity and competitive advantage. Leadership drives security as a priority, and the organization implements standardized, documented practices across all departments.
 
@@ -229,6 +235,8 @@ At this level, you can expect:
 
 ## Level 400 - Predictable
 
+![Level 400](../media/banners/competency-security-400-single.svg)
+
 At level 400 maturity, an organization's approach to security becomes proactive and data-driven. The focus shifts from establishing policies to continuously improving protection through automation, measurement, and prediction.
 
 ### Level 400 Characteristics
@@ -277,6 +285,8 @@ At this level, you can expect:
 ---
 
 ## Level 500 - Optimizing
+
+![Level 500](../media/banners/competency-security-500-single.svg)
 
 At level 500 maturity, organizations view security as a strategic enabler that actively supports business goals. Security is deeply embedded in organizational culture and decision-making at every level.
 
@@ -386,8 +396,10 @@ Security maturity requires more than software licensing. Consider these investme
 |-------|-------------------|-------------------------|
 | 100→200 | Business Basic/Standard or E3 | MFA, Security Defaults, basic monitoring |
 | 200→300 | Business Premium or E3 | Conditional Access, enhanced monitoring |
-| 300→400 | E5 or E5 Security | Advanced threat detection, SIEM, comprehensive DLP |
+| 300→400 | E5, or E3/Business Premium plus a security add-on such as Microsoft Defender Suite (formerly Microsoft 365 E5 Security) | Advanced threat detection and response (Defender XDR), SIEM through Microsoft Sentinel (billed separately in Azure), Purview DLP capabilities that depend on the specific SKU and add-ons |
 | 400→500 | E5 + specialized tools | Behavioral analytics, Zero Trust, automation |
+
+Microsoft 365 suites and Azure security services are licensed separately. Microsoft Sentinel (SIEM) is not included in E5 or in a security add-on; it is billed through Azure based on data ingested and retained ([Microsoft Sentinel billing](https://learn.microsoft.com/azure/sentinel/billing)). Data loss prevention entitlements vary by capability (for example Exchange, SharePoint and OneDrive, Teams, or endpoint DLP) and by SKU, so check the [Microsoft Purview service description](https://learn.microsoft.com/office365/servicedescriptions/microsoft-365-service-descriptions/microsoft-365-tenantlevel-services-licensing-guidance/microsoft-purview-service-description) for the plans and add-ons your organization holds. Product and add-on names change often; confirm current names in the [Microsoft licensing documentation](https://learn.microsoft.com/entra/fundamentals/licensing).
 
 ### Beyond Licensing
 
